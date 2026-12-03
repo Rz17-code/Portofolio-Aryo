@@ -2591,3 +2591,19 @@ body.dark-theme .open-tax-modal-btn {
     transition-delay: 0ms !important;
   }
 }
+
+/* Foto profil di bagian atas */
+.hero-avatar {
+  display: block;
+  width: 104px;
+  height: 104px;
+  margin-bottom: 22px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--paper);
+  box-shadow: 0 0 0 2px var(--accent), var(--card-shadow-hover);
+}
+
+@media (max-width: 560px) {
+  .hero-avatar { width: 84px; height: 84px; margin-bottom: 18px; }
+}

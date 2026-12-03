@@ -14,6 +14,7 @@ export const PORTFOLIO_CONFIG = {
             en: "Finance Officer focused on Accounts Payable, holding a Bachelor of Accounting (GPA 3.66) and a Brevet A&B tax certification, with over 2 years of professional experience in Finance, Accounting, and Data Analysis. Progressed from maker to payment approver, with experience in matching purchase orders with goods receipts, vendor payments, petty cash, weekly bank reconciliations, and managing a monthly cash flow of IDR 3–4.5 billion.",
             zh: "专注应付账款的财务专员，会计学学士（GPA 3.66），持有 Brevet A&B 税务认证，拥有两年以上财务、会计及数据分析工作经验。已从付款制单人（maker）晋升为付款审批人（approver），熟悉采购订单与收货单核对、供应商付款、备用金管理、每周银行对账，并管理每月30–45亿印尼盾的现金流。"
         },
+        photo: "/rozindar-haryo-salam.jpg",
         email: "haryosalam3@gmail.com",
         phone: "081215288361",
         location: { id: "Cilacap, Jawa Tengah", en: "Cilacap, Central Java", zh: "中爪哇省 Cilacap" },
