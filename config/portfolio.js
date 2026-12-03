@@ -10,9 +10,9 @@ export const PORTFOLIO_CONFIG = {
             zh: "寻求职业发展机会"
         },
         leadText: {
-            id: "Finance Officer berfokus pada Account Payable, lulusan S1 Akuntansi (IPK 3,66) dan bersertifikasi Brevet A&B, dengan pengalaman profesional lebih dari 2 tahun di bidang Finance, Accounting, dan Data Analysis. Berpengalaman menangani pencocokan PO dengan penerimaan barang, pembayaran vendor, petty cash, dan rekonsiliasi bank mingguan, serta mengelola arus kas Rp3–4,5 miliar per bulan.",
-            en: "Finance Officer focused on Accounts Payable, holding a Bachelor of Accounting (GPA 3.66) and a Brevet A&B tax certification, with over 2 years of professional experience in Finance, Accounting, and Data Analysis. Experienced in matching purchase orders with goods receipts, vendor payments, petty cash, and weekly bank reconciliations, as well as managing a monthly cash flow of IDR 3–4.5 billion.",
-            zh: "专注应付账款的财务专员，会计学学士（GPA 3.66），持有 Brevet A&B 税务认证，拥有两年以上财务、会计及数据分析工作经验。熟悉采购订单与收货单核对、供应商付款、备用金管理及每周银行对账，并管理每月30–45亿印尼盾的现金流。"
+            id: "Finance Officer berfokus pada Account Payable, lulusan S1 Akuntansi (IPK 3,66) dan bersertifikasi Brevet A&B, dengan pengalaman profesional lebih dari 2 tahun di bidang Finance, Accounting, dan Data Analysis. Berkembang dari maker menjadi approver pembayaran, dengan pengalaman dalam pencocokan PO dengan penerimaan barang, pembayaran vendor, petty cash, rekonsiliasi bank mingguan, serta pengelolaan arus kas Rp3–4,5 miliar per bulan.",
+            en: "Finance Officer focused on Accounts Payable, holding a Bachelor of Accounting (GPA 3.66) and a Brevet A&B tax certification, with over 2 years of professional experience in Finance, Accounting, and Data Analysis. Progressed from maker to payment approver, with experience in matching purchase orders with goods receipts, vendor payments, petty cash, weekly bank reconciliations, and managing a monthly cash flow of IDR 3–4.5 billion.",
+            zh: "专注应付账款的财务专员，会计学学士（GPA 3.66），持有 Brevet A&B 税务认证，拥有两年以上财务、会计及数据分析工作经验。已从付款制单人（maker）晋升为付款审批人（approver），熟悉采购订单与收货单核对、供应商付款、备用金管理、每周银行对账，并管理每月30–45亿印尼盾的现金流。"
         },
         email: "haryosalam3@gmail.com",
         phone: "081215288361",
@@ -95,15 +95,25 @@ export const PORTFOLIO_CONFIG = {
     ],
     journey: [
         {
-            date: "Mar 2025 - Sekarang",
-            role: { id: "Finance Officer – Account Payable", en: "Finance Officer – Accounts Payable", zh: "财务专员（应付账款）" },
+            date: "Nov 2026 - Sekarang",
+            role: { id: "Finance Officer – Account Payable (Approver)", en: "Finance Officer – Accounts Payable (Approver)", zh: "财务专员（应付账款，审批人）" },
             company: "PT Bharata Pharmaceutical",
             highlights: [
-                { id: "Memproses sekitar 20 transaksi per hari melalui BNI Direct Bisnis, myBCA Bisnis, dan Kopra Mandiri tanpa pernah melewati SLA 1 jam per transaksi, sehingga capaian KPI terjaga.", en: "Process around 20 transactions per day via BNI Direct Bisnis, myBCA Bisnis, and Kopra Mandiri, never exceeding the 1-hour SLA per transaction and thereby safeguarding KPI performance.", zh: "每日通过 BNI Direct Bisnis、myBCA Bisnis 及 Kopra Mandiri 处理约20笔交易，从未超过每笔1小时的 SLA 时限，保障 KPI 达成。" },
-                { id: "Mencocokkan purchase order (PO) dengan penerimaan barang serta membayar vendor dan biaya operasional dengan memastikan ketepatan nominal dan jadwal.", en: "Match purchase orders (POs) with goods receipts and pay vendors and operating expenses, ensuring accurate amounts and on-schedule payments.", zh: "核对采购订单（PO）与收货记录，支付供应商货款及运营费用，确保金额准确、按期付款。" },
-                { id: "Mengelola arus kas Rp3–4,5 miliar per bulan pada 7 rekening perusahaan, menjaga dana operasional tetap tersedia tanpa defisit.", en: "Manage a monthly cash flow of IDR 3–4.5 billion across 7 company bank accounts, keeping operating funds available with no deficit.", zh: "管理公司7个银行账户每月30–45亿印尼盾的现金流，保持运营资金充足、无赤字。" },
-                { id: "Melakukan rekonsiliasi bank mingguan untuk meningkatkan akurasi pelaporan keuangan dan meminimalkan selisih transaksi.", en: "Perform weekly bank reconciliations to improve financial reporting accuracy and minimize transaction discrepancies.", zh: "每周进行银行对账，提升财务报告准确性并减少交易差异。" },
-                { id: "Bertanggung jawab atas petty cash Finance Rp3 juta per bulan: verifikasi nota, pencatatan, pengisian ulang, cek saldo fisik, dan pelaporan.", en: "Handle the Finance petty cash of IDR 3 million per month: receipt verification, expense recording, replenishment, physical cash counts, and reporting.", zh: "负责财务部每月300万印尼盾备用金：票据审核、记账、补充、现金实盘及报告。" }
+                { id: "Menyetujui (approve) 30+ transaksi pembayaran per hari melalui BNI Direct Bisnis, myBCA Bisnis, dan Kopra Mandiri, seluruhnya tepat dalam SLA 1 jam per transaksi sehingga pembayaran lebih cepat dan capaian KPI terjaga.", en: "Review and approve 30+ payment transactions per day via BNI Direct Bisnis, myBCA Bisnis, and Kopra Mandiri, consistently within the 1-hour SLA per transaction, speeding up payments and safeguarding KPI performance.", zh: "每日通过 BNI Direct Bisnis、myBCA Bisnis 及 Kopra Mandiri 审批30笔以上付款交易，全部在每笔1小时的 SLA 时限内完成，加快付款速度并保障 KPI 达成。" },
+                { id: "Memeriksa kesesuaian nominal serta kelengkapan data dan dokumen pendukung (invoice, PO, penerimaan barang) untuk menemukan kesalahan sebelum pembayaran disetujui.", en: "Check amounts and the completeness of supporting data and documents (invoices, POs, goods receipts) to catch errors before payments are approved.", zh: "核对金额及支持数据与单据（发票、采购订单、收货记录）的完整性，在付款获批前发现错误。" }
+            ],
+            tags: ["Payment Approval", "Document Review", "SLA"]
+        },
+        {
+            date: "Mar 2025 - Okt 2026",
+            role: { id: "Finance Officer – Account Payable (Maker)", en: "Finance Officer – Accounts Payable (Maker)", zh: "财务专员（应付账款，制单人）" },
+            company: "PT Bharata Pharmaceutical",
+            highlights: [
+                { id: "Memproses sekitar 20 transaksi per hari melalui BNI Direct Bisnis, myBCA Bisnis, dan Kopra Mandiri tanpa pernah melewati SLA 1 jam per transaksi, sehingga capaian KPI terjaga.", en: "Processed around 20 transactions per day via BNI Direct Bisnis, myBCA Bisnis, and Kopra Mandiri, never exceeding the 1-hour SLA per transaction and thereby safeguarding KPI performance.", zh: "每日通过 BNI Direct Bisnis、myBCA Bisnis 及 Kopra Mandiri 处理约20笔交易，从未超过每笔1小时的 SLA 时限，保障 KPI 达成。" },
+                { id: "Mencocokkan purchase order (PO) dengan penerimaan barang serta membayar vendor dan biaya operasional dengan memastikan ketepatan nominal dan jadwal.", en: "Matched purchase orders (POs) with goods receipts and paid vendors and expenses, ensuring accurate amounts and on-time payments.", zh: "核对采购订单（PO）与收货记录，支付供应商货款及运营费用，确保金额准确、按期付款。" },
+                { id: "Mengelola arus kas Rp3–4,5 miliar per bulan pada 7 rekening perusahaan, menjaga dana operasional tersedia tanpa defisit.", en: "Managed IDR 3–4.5 billion in monthly cash flow across 7 bank accounts, keeping operating funds available with no deficit.", zh: "管理公司7个银行账户每月30–45亿印尼盾的现金流，保持运营资金充足、无赤字。" },
+                { id: "Melakukan rekonsiliasi bank mingguan untuk meningkatkan akurasi pelaporan keuangan dan meminimalkan selisih transaksi.", en: "Performed weekly bank reconciliations to improve financial reporting accuracy and minimize transaction discrepancies.", zh: "每周进行银行对账，提升财务报告准确性并减少交易差异。" },
+                { id: "Mengelola petty cash Finance Rp3 juta per bulan (verifikasi nota, pencatatan, pengisian ulang, cek saldo fisik, pelaporan).", en: "Handled the Finance petty cash of IDR 3 million per month: receipt verification, expense recording, replenishment, physical cash counts, and reporting.", zh: "负责财务部每月300万印尼盾备用金：票据审核、记账、补充、现金实盘及报告。" }
             ],
             tags: ["Account Payable", "Cash Flow", "Bank Reconciliation", "Petty Cash"]
         },

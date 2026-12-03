@@ -25,8 +25,13 @@ const steps = [
   },
   {
     key: 'payment',
-    title: { id: 'Pembayaran Vendor', en: 'Vendor Payment', zh: '供应商付款' },
+    title: { id: 'Input Pembayaran (Maker)', en: 'Payment Entry (Maker)', zh: '付款制单（Maker）' },
     note: 'BNI Direct · myBCA · Kopra'
+  },
+  {
+    key: 'approval',
+    title: { id: 'Approval Pembayaran', en: 'Payment Approval', zh: '付款审批' },
+    note: { id: 'Cek invoice, PO & penerimaan', en: 'Invoice, PO & receipt checked', zh: '核对发票、PO 与收货' }
   },
   {
     key: 'reconciliation',
@@ -36,7 +41,7 @@ const steps = [
 ];
 
 const facts = [
-  { id: '±20 transaksi/hari', en: '~20 transactions/day', zh: '每日约20笔交易' },
+  { id: '30+ approval/hari', en: '30+ approvals/day', zh: '每日审批30笔以上' },
   { id: 'SLA 1 jam/transaksi', en: '1-hour SLA each', zh: '每笔1小时 SLA' }
 ];
 

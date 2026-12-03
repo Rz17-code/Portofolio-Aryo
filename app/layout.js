@@ -3,11 +3,12 @@ import { Analytics } from '@vercel/analytics/react';
 
 export const metadata = {
   title: "Rozindar Haryo Salam | Finance Officer – Account Payable",
-  description: "Portofolio Rozindar Haryo Salam, Finance Officer Account Payable: pencocokan PO, pembayaran vendor, petty cash, rekonsiliasi bank, dan pengelolaan arus kas Rp3–4,5 miliar per bulan.",
+  description: "Portofolio Rozindar Haryo Salam, Finance Officer Account Payable (approver pembayaran): approval pembayaran, pencocokan PO, pembayaran vendor, petty cash, rekonsiliasi bank, dan pengelolaan arus kas Rp3–4,5 miliar per bulan.",
   keywords: [
     "Rozindar Haryo Salam",
     "Finance Officer",
     "Account Payable",
+    "Payment Approval",
     "Finance Staff",
     "Rekonsiliasi Bank",
     "Cash Flow",

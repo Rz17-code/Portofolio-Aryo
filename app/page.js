@@ -46,10 +46,10 @@ const copy = {
   catSoftware: { id: 'Aplikasi & Sistem Web', en: 'Web Apps & Systems', zh: 'Web 应用与系统' },
   taxDemoEyebrow: { id: "Demo Perpajakan & Aset Interaktif", en: "Interactive Tax & Asset Demo", zh: "互动税务与资产演示" },
   taxDemoTitle: { id: "Kalkulator Pajak Indonesia & Penyusutan Fiskal", en: "Indonesian Tax & Depreciation Engine", zh: "印尼税务与折旧计算引擎" },
-  taxDemoDesc: { id: "Simulasikan perhitungan PPh Pasal 21 (TER & UU HPP), PPh 22, PPh Final (PP 55/2022), serta Jadwal Penyusutan Aset Tetap berdasarkan PMK 72/2023 secara instan dalam modul Pop-up.", en: "Simulate PPh 21, PPh 22, PPh Final, and Asset Depreciation schedules instantly in a Pop-up modal.", zh: "在弹窗中即时模拟 PPh 21, 22, PPh Final 及资产折旧计划。" },
+  taxDemoDesc: { id: "Simulasikan perhitungan PPh Pasal 21 (tarif progresif UU HPP), PPh 22, PPh Final (PP 55/2022), serta Jadwal Penyusutan Aset Tetap berdasarkan PMK 72/2023 secara instan dalam modul Pop-up.", en: "Simulate PPh 21, PPh 22, PPh Final, and Asset Depreciation schedules instantly in a Pop-up modal.", zh: "在弹窗中即时模拟 PPh 21, 22, PPh Final 及资产折旧计划。" },
   openTaxModal: { id: "Buka Kalkulator Pajak & Penyusutan (Pop-up) →", en: "Open Tax & Depreciation Calculator (Pop-up) →", zh: "打开税务与折旧计算器 (弹窗) →" },
   taxPills: [
-    { id: 'PPh 21 (TER & UU HPP 2021)', en: 'PPh 21 (TER & HPP Law 2021)', zh: 'PPh 21（TER 与 2021 年 HPP 法）' },
+    { id: 'PPh 21 (Tarif Progresif UU HPP)', en: 'PPh 21 (HPP Law Progressive Rates)', zh: 'PPh 21（HPP 法累进税率）' },
     { id: 'PPh Final UMKM 0.5% (PP 55/2022)', en: 'MSME Final Tax 0.5% (PP 55/2022)', zh: '中小企业最终税 0.5%（PP 55/2022）' },
     { id: 'PPh 22 & Sewa 10%', en: 'PPh 22 & 10% Rental Tax', zh: 'PPh 22 及 10% 租赁税' },
     { id: 'Penyusutan Aset (PMK 72/2023)', en: 'Asset Depreciation (PMK 72/2023)', zh: '资产折旧（PMK 72/2023）' }
