@@ -2595,8 +2595,8 @@ body.dark-theme .open-tax-modal-btn {
 /* Foto profil di bagian atas */
 .hero-avatar {
   display: block;
-  width: 104px;
-  height: 104px;
+  width: 148px;
+  height: 148px;
   margin-bottom: 22px;
   object-fit: cover;
   border-radius: 50%;
@@ -2605,5 +2605,5 @@ body.dark-theme .open-tax-modal-btn {
 }
 
 @media (max-width: 560px) {
-  .hero-avatar { width: 84px; height: 84px; margin-bottom: 18px; }
+  .hero-avatar { width: 112px; height: 112px; margin-bottom: 18px; }
 }

@@ -306,7 +306,7 @@ export default function Home() {
 
         <section className="intro" id="top">
           <div className="hero-main">
-            <Image className="hero-avatar" src={profile.photo} alt={profile.fullName} width={320} height={320} sizes="104px" priority />
+            <Image className="hero-avatar" src={profile.photo} alt={profile.fullName} width={320} height={320} sizes="(max-width: 560px) 112px, 148px" priority />
             <p className="availability">{t(profile.badgeText)}</p>
             <h1>{profile.fullName}</h1>
             <p className="role">{t(profile.title)}</p>
